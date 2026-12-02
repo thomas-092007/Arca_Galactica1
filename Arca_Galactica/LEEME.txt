@@ -1,0 +1,8 @@
+ARCA GALACTICA - JUEGO
+
+Contenido: código fuente Java, imágenes, sonidos y archivo de ranking.
+Punto de entrada: src/main/java/controller/Main.java
+Recursos: src/main/resources/
+
+Abre la carpeta Arca_Galactica en tu IDE Java y ejecuta controller.Main.
+El juego necesita Java instalado. El ranking se guarda en ranking/ranking.txt.
